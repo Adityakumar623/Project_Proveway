@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BOGO Offer Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="card">
+        <header>
+            <h2>YAY! It's BOGO</h2>
+        </header>
+
+        <form id="bogo-form">
+            <div class="option-box selected" data-price="10.00">
+                <input type="radio" id="unit1" name="unit-option" value="10.00" checked>
+                <label for="unit1" class="option-content">
+                    <div class="option-title">
+                        <strong>1 Unit</strong>
+                        <span class="discount-badge">10% Off</span>
+                    </div>
+                    <div class="option-price">
+                        <strong>$10.00 USD</strong>
+                        <span class="strikethrough">$24.00 USD</span>
+                    </div>
+                    <span class="option-subtitle">Standard Price</span>
+                </label>
+                <div class="sub-options">
+                    <div class="sub-option-header">
+                        <span>Size</span>
+                        <span>Colour</span>
+                    </div>
+                    <div class="sub-option-row">
+                        <span>#1</span>
+                        <select name="size1_1">
+                            <option value="S">S</option>
+                            <option value="M">M</option>
+                            <option value="L">L</option>
+                        </select>
+                        <select name="colour1_1">
+                            <option value="Black">Black</option>
+                            <option value="White">White</option>
+                        </select>
+                    </div>
+                </div>
+            </div>
+
+            <div class="option-box popular" data-price="18.00">
+                <div class="popular-banner">MOST POPULAR</div>
+                <input type="radio" id="unit2" name="unit-option" value="18.00">
+                <label for="unit2" class="option-content">
+                    <div class="option-title">
+                        <strong>2 Unit</strong>
+                        <span class="discount-badge">20% Off</span>
+                    </div>
+                    <div class="option-price">
+                        <strong>$18.00 USD</strong>
+                        <span class="strikethrough">$24.00 USD</span>
+                    </div>
+                </label>
+                <div class="sub-options">
+                    <div class="sub-option-header">
+                        <span>Size</span>
+                        <span>Colour</span>
+                    </div>
+                    <div class="sub-option-row">
+                        <span>#1</span>
+                        <select name="size2_1">
+                            <option value="S">S</option>
+                            <option value="M">M</option>
+                            <option value="L">L</option>
+                        </select>
+                        <select name="colour2_1">
+                            <option value="Black">Black</option>
+                            <option value="White">White</option>
+                        </select>
+                    </div>
+                    <div class="sub-option-row">
+                        <span>#2</span>
+                        <select name="size2_2">
+                            <option value="S">S</option>
+                            <option value="M">M</option>
+                            <option value="L">L</option>
+                        </select>
+                        <select name="colour2_2">
+                            <option value="Colour">Colour</option>
+                            <option value="Red">Red</option>
+                            <option value="Blue">Blue</option>
+                        </select>
+                    </div>
+                </div>
+            </div>
+
+            <div class="option-box" data-price="24.00">
+                <input type="radio" id="unit3" name="unit-option" value="24.00">
+                <label for="unit3" class="option-content">
+                    <div class="option-title">
+                        <strong>3 Unit</strong>
+                        <span class="discount-badge">30% Off</span>
+                    </div>
+                    <div class="option-price">
+                        <strong>$24.00 USD</strong>
+                        <span class="strikethrough">$24.00 USD</span>
+                    </div>
+                </label>
+                <div class="sub-options">
+                    <div class="sub-option-header">
+                        <span>Size</span>
+                        <span>Colour</span>
+                    </div>
+                    <div class="sub-option-row">
+                        <span>#1</span>
+                        <select name="size3_1">
+                            <option value="S">S</option>
+                            <option value="M">M</option>
+                            <option value="L">L</option>
+                        </select>
+                        <select name="colour3_1">
+                            <option value="Colour">Colour</option>
+                        </select>
+                    </div>
+                    <div class="sub-option-row">
+                        <span>#2</span>
+                        <select name="size3_2">
+                            <option value="S">S</option>
+                            <option value="M">M</option>
+                            <option value="L">L</option>
+                        </select>
+                        <select name="colour3_2">
+                            <option value="Colour">Colour</option>
+                        </select>
+                    </div>
+                    <div class="sub-option-row">
+                        <span>#3</span>
+                        <select name="size3_3">
+                            <option value="S">S</option>
+                            <option value="M">M</option>
+                            <option value="L">L</option>
+                        </select>
+                        <select name="colour3_3">
+                            <option value="Colour">Colour</option>
+                        </select>
+                    </div>
+                </div>
+            </div>
+        </form>
+
+        <footer class="card-footer">
+            <div class="delivery-total">
+                <span class="free-delivery">Free Delivery</span>
+                <span class="total-price">Total : $10.00 USD</span>
+            </div>
+            <button class="add-to-cart-btn">
+                <span>+</span> Add to Cart
+            </button>
+            <p class="powered-by">@ Powered by Pumper</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
